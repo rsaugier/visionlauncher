@@ -2,9 +2,19 @@
 
 *[Version française](README.fr.md)*
 
-An Android home screen for blind and low-vision people. A single button covers almost the whole screen. It opens [Guided Vision](https://support.google.com/accessibility/android/answer/18365638?hl=en), the Gemini Live mode that describes aloud what the camera sees.
+## Why this app
 
-The phone always comes back to this one button: after a restart, when a session ends, or with the Home button.
+[Guided Vision](https://support.google.com/accessibility/android/answer/18365638?hl=en), a mode of Gemini Live, describes aloud what the phone's camera sees and answers questions about it. It can help blind and low-vision people with things like reading a label or finding an object.
+
+But starting it almost requires being able to see. You have to find the right app or a small accessibility button, wait without knowing whether it is working, then find your way back to the home screen. One wrong tap can leave you stuck on an unfamiliar screen.
+
+Vision Launcher removes these obstacles, so that a person who cannot read the screen can start and stop Guided Vision without help:
+
+- **One action:** the home screen is a single button that covers almost the whole screen, ready as soon as the phone is on.
+- **Sound at every step:** the phone says what is happening, including when something fails.
+- **A simple way to stop:** say goodbye to Gemini or press the power button, and the phone returns to the button by itself.
+
+The app does not replace Gemini: it only makes it easier to reach. A sighted person sets up the phone once.
 
 > **Warning:** Guided Vision can make mistakes. Google states that it is not a mobility aid, and must not be used for navigation or obstacle detection.
 

@@ -2,9 +2,19 @@
 
 *[English version](README.md)*
 
-Un écran d'accueil Android pour les personnes aveugles ou malvoyantes. Un seul bouton couvre presque tout l'écran. Il ouvre la [vision guidée](https://support.google.com/accessibility/android/answer/18365638?hl=fr), le mode de Gemini Live qui décrit à voix haute ce que voit la caméra.
+## Pourquoi cette application
 
-Le téléphone revient toujours à ce bouton : après un redémarrage, à la fin d'une session ou avec le bouton Accueil.
+La [vision guidée](https://support.google.com/accessibility/android/answer/18365638?hl=fr), un mode de Gemini Live, décrit à voix haute ce que voit la caméra du téléphone et répond aux questions. Elle peut aider les personnes aveugles ou malvoyantes à lire une étiquette ou à retrouver un objet, par exemple.
+
+Mais pour la lancer, il faut presque y voir. Il faut trouver la bonne application ou un petit bouton d'accessibilité, attendre sans savoir si cela fonctionne, puis retrouver l'écran d'accueil. Une seule fausse manipulation peut laisser l'utilisateur bloqué sur un écran inconnu.
+
+Vision Launcher supprime ces obstacles, pour qu'une personne qui ne peut pas lire l'écran puisse lancer et arrêter la vision guidée sans aide :
+
+- **Une seule action :** l'écran d'accueil est un bouton unique qui couvre presque tout l'écran, prêt dès que le téléphone est allumé.
+- **Du son à chaque étape :** le téléphone dit ce qui se passe, y compris en cas d'échec.
+- **Un arrêt simple :** il suffit de dire au revoir à Gemini ou d'appuyer sur le bouton marche/arrêt, et le téléphone revient de lui-même au bouton.
+
+L'application ne remplace pas Gemini : elle en facilite seulement l'accès. Une personne voyante configure le téléphone une seule fois.
 
 > **Attention :** la vision guidée peut se tromper. Google précise que ce n'est pas une aide à la mobilité, et qu'il ne faut pas l'utiliser pour se déplacer ou détecter des obstacles.
 

@@ -7,10 +7,10 @@
     <string name="say_opening">Abrindo a ajuda visual. Aguarde.</string>
     <string name="say_wrong_place">Toque no meio da tela.</string>
     <string name="error_missing">A ajuda visual não está disponível. O app Gemini precisa estar instalado, ativado e atualizado.</string>
-    <string name="error_service_off">A ajuda visual não está configurada. Alguém precisa ativar o Vision nas configurações de acessibilidade do telefone.</string>
-    <string name="service_description">Permite que o botão grande do Vision abra a Visão Guiada, pressionando o botão de acessibilidade do Android. O Vision não lê a tela. Ele só sabe quando a câmera e o microfone estão em uso, para voltar à tela inicial quando a Visão Guiada termina.\n\nAtenção: deixe o atalho do Vision desativado. Se ele estiver ativado, o botão grande não abrirá mais a Visão Guiada.</string>
-    <string name="service_intro">Atenção: deixe o atalho do Vision desativado. Se ele estiver ativado, o botão grande não abrirá mais a Visão Guiada.</string>
-    <string name="error_own_shortcut">A ajuda visual está bloqueada pelo atalho do Vision. Alguém precisa desativar o atalho do Vision nas configurações de acessibilidade do telefone.</string>
+    <string name="error_service_off">A ajuda visual não está configurada. Alguém precisa ativar o Vision Launcher nas configurações de acessibilidade do telefone.</string>
+    <string name="service_description">Permite que o botão grande do Vision Launcher abra a Visão Guiada, pressionando o botão de acessibilidade do Android. O Vision Launcher não lê a tela. Ele só sabe quando a câmera e o microfone estão em uso, para voltar à tela inicial quando a Visão Guiada termina.\n\nAtenção: deixe o atalho do Vision Launcher desativado. Se ele estiver ativado, o botão grande não abrirá mais a Visão Guiada.</string>
+    <string name="service_intro">Atenção: deixe o atalho do Vision Launcher desativado. Se ele estiver ativado, o botão grande não abrirá mais a Visão Guiada.</string>
+    <string name="error_own_shortcut">A ajuda visual está bloqueada pelo atalho do Vision Launcher. Alguém precisa desativar o atalho do Vision Launcher nas configurações de acessibilidade do telefone.</string>
     <string name="error_shortcuts">A ajuda visual não está configurada. Nas configurações de acessibilidade do telefone, alguém precisa escolher a Visão Guiada como único atalho do botão de acessibilidade.</string>
     <string name="error_not_opened">A ajuda visual não abriu. Toque no meio da tela para tentar de novo.</string>
     <string name="error_no_camera">A ajuda visual não começou. Pressione o botão de início e tente de novo.</string>

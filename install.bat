@@ -2,7 +2,7 @@
 rem Installs the APK on the phone connected over USB. Result is also saved in install-log.txt.
 setlocal
 cd /d "%~dp0"
-set "APK=VisionLauncher-0.7.apk"
+set "APK=VisionLauncher-0.8.apk"
 set "LOG=install-log.txt"
 
 set "ADB=%LOCALAPPDATA%\Android\Sdk\platform-tools\adb.exe"
@@ -26,7 +26,7 @@ set "RESULT=%ERRORLEVEL%"
 
 type "%LOG%"
 echo.
-if "%RESULT%"=="0" (echo INSTALLED: open "Vision" on the phone.) else (echo INSTALL FAILED: see the message above.)
+if "%RESULT%"=="0" (echo INSTALLED: open "Vision Launcher" on the phone.) else (echo INSTALL FAILED: see the message above.)
 pause
 exit /b %RESULT%
 

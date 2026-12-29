@@ -4,7 +4,7 @@
 
 An Android home screen for blind and low-vision people. A single button covers almost the whole screen. It opens [Guided Vision](https://support.google.com/accessibility/android/answer/18365638?hl=en), the Gemini Live mode that describes aloud what the camera sees.
 
-The phone always comes back to this one button: after a restart, when a session ends, or with the Home button. On the phone, the app is called **Vision**.
+The phone always comes back to this one button: after a restart, when a session ends, or with the Home button.
 
 > **Warning:** Guided Vision can make mistakes. Google states that it is not a mobility aid, and must not be used for navigation or obstacle detection.
 
@@ -44,23 +44,23 @@ Guided Vision must be the **only** shortcut on the Accessibility button. With se
 1. On the phone, turn on [USB debugging](https://developer.android.com/studio/debug/dev-options), then connect the phone to the computer.
 2. [Build and install the app](#build).
 
-### 3. Turn on the Vision service
+### 3. Turn on the Vision Launcher service
 
-1. In the Android settings, open **Accessibility > Vision** and turn on the service.
-2. Leave the **Vision shortcut off**. If it is on, the big button no longer opens Guided Vision.
+1. In the Android settings, open **Accessibility > Vision Launcher** and turn on the service.
+2. Leave the **Vision Launcher shortcut off**. If it is on, the big button no longer opens Guided Vision.
 
-If you copied the APK to the phone instead of installing it over USB, Android 13 or later may refuse with a "Restricted setting" message. Open **Settings > Apps > Vision**, then the three-dot menu, and choose **Allow restricted settings**.
+If you copied the APK to the phone instead of installing it over USB, Android 13 or later may refuse with a "Restricted setting" message. Open **Settings > Apps > Vision Launcher**, then the three-dot menu, and choose **Allow restricted settings**.
 
 ### 4. Test, then make it the home screen
 
-1. Open **Vision**, listen to the welcome message, and tap the button. Guided Vision should open.
+1. Open **Vision Launcher**, listen to the welcome message, and tap the button. Guided Vision should open.
 2. Say goodbye to Gemini. After a few seconds, the phone should return to the button.
-3. If this works, open **Settings > Apps > Default apps > Home app** and choose **Vision**.
+3. If this works, open **Settings > Apps > Default apps > Home app** and choose **Vision Launcher**.
 
 ### 5. Recommended settings
 
 - **Three-button navigation**, so that the Home button is always in the same place.
-- **No PIN**, if the user accepts the risk: anyone who picks up the phone can then use it. With a PIN, it must be entered after every restart and each time the screen locks, before Vision can open.
+- **No PIN**, if the user accepts the risk: anyone who picks up the phone can then use it. With a PIN, it must be entered after every restart and each time the screen locks, before Vision Launcher can open.
 
 ### Going back
 
@@ -71,8 +71,8 @@ To return to the previous home screen, open the settings from the notification s
 | What the app says | What to do |
 | --- | --- |
 | "Vision is not available…" | Install, enable or update Gemini. If it is up to date, Google may have changed Guided Vision: see [Limits](#limits). |
-| "Someone must turn on Vision in the accessibility settings…" | Turn on the Vision service (step 3). Android turns it off if the app is force-stopped. |
-| "Vision is blocked by its own shortcut…" | Turn off the Vision shortcut (step 3). |
+| "Someone must turn on Vision Launcher in the accessibility settings…" | Turn on the Vision Launcher service (step 3). Android turns it off if the app is force-stopped. |
+| "Vision is blocked by its own shortcut…" | Turn off the Vision Launcher shortcut (step 3). |
 | "…choose Guided Vision as the only shortcut of the Accessibility button." | Repeat step 1, and remove any other shortcut from the Accessibility button. |
 | "Vision did not open…" | Try again. If it still fails, tap the Accessibility button of Android itself: if that fails too, the problem is in Gemini or its settings. |
 | "Vision did not start…" | No camera opened within 45 seconds. Check the internet connection, and that Gemini may use the camera. |
@@ -92,7 +92,7 @@ The app has no network access and does not use the camera or the microphone itse
 
 ### Opening Guided Vision
 
-The big button asks Android to press its own Accessibility button (`GLOBAL_ACTION_ACCESSIBILITY_BUTTON`), whose shortcut is Guided Vision. Only an accessibility service may do this, which is why Vision must be turned on in the accessibility settings. The service receives no events and cannot read the screen.
+The big button asks Android to press its own Accessibility button (`GLOBAL_ACTION_ACCESSIBILITY_BUTTON`), whose shortcut is Guided Vision. Only an accessibility service may do this, which is why Vision Launcher must be turned on in the accessibility settings. The service receives no events and cannot read the screen.
 
 Version 0.1 started the target of that shortcut directly: `com.google.android.apps.bard/.shellapp.VisualInterpreterShortcutActivity`. In our tests with Gemini 1.0.411, this activity closed at once when an app or adb started it, and opened Gemini when the system did.
 
@@ -119,7 +119,7 @@ According to Google, the conversation goes on if "Use Gemini without unlocking" 
 
 ## Languages
 
-The app follows the phone's language, for both the displayed and the spoken messages: English, Arabic, Dutch, French, German, Hindi, Italian, Japanese, Polish, Portuguese, Spanish and Turkish. On Android 13 or later, you can also choose a language for this app only, in **Settings > Apps > Vision > Language**.
+The app follows the phone's language, for both the displayed and the spoken messages: English, Arabic, Dutch, French, German, Hindi, Italian, Japanese, Polish, Portuguese, Spanish and Turkish. On Android 13 or later, you can also choose a language for this app only, in **Settings > Apps > Vision Launcher > Language**.
 
 If the phone has no voice for its language, the app speaks English.
 
@@ -147,7 +147,7 @@ On macOS or Linux, use `./gradlew`. To get only the APK, run `gradlew assembleDe
 
 `install.bat` (Windows) installs an APK named `VisionLauncher-<version>.apk` from this folder and keeps a log, which helps when someone else has to do it. The expected version is set at the top of the file.
 
-An APK built on another computer has a different signature, so Android refuses it as an update. Uninstall Vision first, then repeat steps 2 to 4 of the setup.
+An APK built on another computer has a different signature, so Android refuses it as an update. Uninstall Vision Launcher first, then repeat steps 2 to 4 of the setup.
 
 ## Licence
 

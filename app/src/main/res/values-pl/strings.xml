@@ -7,10 +7,10 @@
     <string name="say_opening">Otwieram pomoc wzrokową. Proszę czekać.</string>
     <string name="say_wrong_place">Dotknij środka ekranu.</string>
     <string name="error_missing">Pomoc wzrokowa jest niedostępna. Aplikacja Gemini musi być zainstalowana, włączona i aktualna.</string>
-    <string name="error_service_off">Pomoc wzrokowa nie jest skonfigurowana. Ktoś musi włączyć Vision w ustawieniach ułatwień dostępu telefonu.</string>
-    <string name="service_description">Pozwala dużemu przyciskowi Vision otwierać widok z asystą przez naciśnięcie przycisku ułatwień dostępu Androida. Vision nie odczytuje ekranu. Wie tylko, kiedy aparat i mikrofon są używane, aby po zakończeniu widoku z asystą wrócić do ekranu głównego.\n\nUwaga: pozostaw skrót Vision wyłączony. Jeśli jest włączony, duży przycisk nie otwiera już widoku z asystą.</string>
-    <string name="service_intro">Uwaga: pozostaw skrót Vision wyłączony. Jeśli jest włączony, duży przycisk nie otwiera już widoku z asystą.</string>
-    <string name="error_own_shortcut">Pomoc wzrokowa jest zablokowana przez skrót Vision. Ktoś musi wyłączyć skrót Vision w ustawieniach ułatwień dostępu telefonu.</string>
+    <string name="error_service_off">Pomoc wzrokowa nie jest skonfigurowana. Ktoś musi włączyć Vision Launcher w ustawieniach ułatwień dostępu telefonu.</string>
+    <string name="service_description">Pozwala dużemu przyciskowi Vision Launcher otwierać widok z asystą przez naciśnięcie przycisku ułatwień dostępu Androida. Vision Launcher nie odczytuje ekranu. Wie tylko, kiedy aparat i mikrofon są używane, aby po zakończeniu widoku z asystą wrócić do ekranu głównego.\n\nUwaga: pozostaw skrót Vision Launcher wyłączony. Jeśli jest włączony, duży przycisk nie otwiera już widoku z asystą.</string>
+    <string name="service_intro">Uwaga: pozostaw skrót Vision Launcher wyłączony. Jeśli jest włączony, duży przycisk nie otwiera już widoku z asystą.</string>
+    <string name="error_own_shortcut">Pomoc wzrokowa jest zablokowana przez skrót Vision Launcher. Ktoś musi wyłączyć skrót Vision Launcher w ustawieniach ułatwień dostępu telefonu.</string>
     <string name="error_shortcuts">Pomoc wzrokowa nie jest skonfigurowana. W ustawieniach ułatwień dostępu telefonu ktoś musi wybrać widok z asystą jako jedyny skrót przycisku ułatwień dostępu.</string>
     <string name="error_not_opened">Pomoc wzrokowa się nie otworzyła. Dotknij środka ekranu, aby spróbować ponownie.</string>
     <string name="error_no_camera">Pomoc wzrokowa się nie uruchomiła. Naciśnij przycisk ekranu głównego i spróbuj ponownie.</string>

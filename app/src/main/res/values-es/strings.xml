@@ -7,10 +7,10 @@
     <string name="say_opening">Abriendo la ayuda visual. Espere, por favor.</string>
     <string name="say_wrong_place">Toque el centro de la pantalla.</string>
     <string name="error_missing">La ayuda visual no está disponible. La aplicación Gemini debe estar instalada, habilitada y actualizada.</string>
-    <string name="error_service_off">La ayuda visual no está configurada. Alguien debe activar Vision en los ajustes de accesibilidad del teléfono.</string>
-    <string name="service_description">Permite que el botón grande de Vision abra Visión guiada pulsando el botón de accesibilidad de Android. Vision no lee la pantalla. Solo sabe cuándo se usan la cámara y el micrófono, para volver a la pantalla de inicio cuando termina Visión guiada.\n\nAtención: deje desactivado el acceso directo de Vision. Si está activado, el botón grande ya no abre Visión guiada.</string>
-    <string name="service_intro">Atención: deje desactivado el acceso directo de Vision. Si está activado, el botón grande ya no abre Visión guiada.</string>
-    <string name="error_own_shortcut">La ayuda visual está bloqueada por el acceso directo de Vision. Alguien debe desactivar el acceso directo de Vision en los ajustes de accesibilidad del teléfono.</string>
+    <string name="error_service_off">La ayuda visual no está configurada. Alguien debe activar Vision Launcher en los ajustes de accesibilidad del teléfono.</string>
+    <string name="service_description">Permite que el botón grande de Vision Launcher abra Visión guiada pulsando el botón de accesibilidad de Android. Vision Launcher no lee la pantalla. Solo sabe cuándo se usan la cámara y el micrófono, para volver a la pantalla de inicio cuando termina Visión guiada.\n\nAtención: deje desactivado el acceso directo de Vision Launcher. Si está activado, el botón grande ya no abre Visión guiada.</string>
+    <string name="service_intro">Atención: deje desactivado el acceso directo de Vision Launcher. Si está activado, el botón grande ya no abre Visión guiada.</string>
+    <string name="error_own_shortcut">La ayuda visual está bloqueada por el acceso directo de Vision Launcher. Alguien debe desactivar el acceso directo de Vision Launcher en los ajustes de accesibilidad del teléfono.</string>
     <string name="error_shortcuts">La ayuda visual no está configurada. En los ajustes de accesibilidad del teléfono, alguien debe elegir Visión guiada como único acceso directo del botón de accesibilidad.</string>
     <string name="error_not_opened">La ayuda visual no se ha abierto. Toque el centro de la pantalla para volver a intentarlo.</string>
     <string name="error_no_camera">La ayuda visual no se ha iniciado. Pulse el botón de inicio y vuelva a intentarlo.</string>

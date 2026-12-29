@@ -7,10 +7,10 @@
     <string name="say_opening">視覚サポートを開いています。お待ちください。</string>
     <string name="say_wrong_place">画面の中央をタッチしてください。</string>
     <string name="error_missing">視覚サポートを利用できません。Gemini アプリがインストールされ、有効で、最新の状態である必要があります。</string>
-    <string name="error_service_off">視覚サポートが設定されていません。どなたかに、スマートフォンのユーザー補助の設定で Vision をオンにしてもらってください。</string>
-    <string name="service_description">Vision の大きなボタンが Android のユーザー補助機能ボタンを押して、シンプルガイドを開けるようにします。Vision は画面を読み取りません。シンプルガイドの終了時にホーム画面に戻るため、カメラとマイクが使用中かどうかだけを確認します。\n\n注意: Vision のショートカットはオフのままにしてください。オンにすると、大きなボタンでシンプルガイドを開けなくなります。</string>
-    <string name="service_intro">注意: Vision のショートカットはオフのままにしてください。オンにすると、大きなボタンでシンプルガイドを開けなくなります。</string>
-    <string name="error_own_shortcut">Vision のショートカットが視覚サポートを妨げています。どなたかに、スマートフォンのユーザー補助の設定で Vision のショートカットをオフにしてもらってください。</string>
+    <string name="error_service_off">視覚サポートが設定されていません。どなたかに、スマートフォンのユーザー補助の設定で Vision Launcher をオンにしてもらってください。</string>
+    <string name="service_description">Vision Launcher の大きなボタンが Android のユーザー補助機能ボタンを押して、シンプルガイドを開けるようにします。Vision Launcher は画面を読み取りません。シンプルガイドの終了時にホーム画面に戻るため、カメラとマイクが使用中かどうかだけを確認します。\n\n注意: Vision Launcher のショートカットはオフのままにしてください。オンにすると、大きなボタンでシンプルガイドを開けなくなります。</string>
+    <string name="service_intro">注意: Vision Launcher のショートカットはオフのままにしてください。オンにすると、大きなボタンでシンプルガイドを開けなくなります。</string>
+    <string name="error_own_shortcut">Vision Launcher のショートカットが視覚サポートを妨げています。どなたかに、スマートフォンのユーザー補助の設定で Vision Launcher のショートカットをオフにしてもらってください。</string>
     <string name="error_shortcuts">視覚サポートが設定されていません。どなたかに、スマートフォンのユーザー補助の設定で、ユーザー補助機能ボタンのショートカットとしてシンプルガイドだけを選んでもらってください。</string>
     <string name="error_not_opened">視覚サポートが開きませんでした。もう一度試すには、画面の中央をタッチしてください。</string>
     <string name="error_no_camera">視覚サポートが始まりませんでした。ホームボタンを押してから、もう一度お試しください。</string>

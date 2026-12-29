@@ -221,7 +221,7 @@ public class MainActivity extends Activity implements SessionWatcher.Listener {
             }
         }
         if (own) {
-            Log.w(TAG, "The shortcut of Vision is on");
+            Log.w(TAG, "The shortcut of Vision Launcher is on");
             return R.string.error_own_shortcut;
         }
         if (!guidedVision || other) {

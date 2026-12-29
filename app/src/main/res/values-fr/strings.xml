@@ -7,10 +7,10 @@
     <string name="say_opening">J\'ouvre la vision. Patientez.</string>
     <string name="say_wrong_place">Touchez le milieu de l\'écran.</string>
     <string name="error_missing">La vision n\'est pas disponible. L\'application Gemini doit être installée, activée et à jour.</string>
-    <string name="error_service_off">La vision n\'est pas configurée. Quelqu\'un doit activer Vision dans les réglages d\'accessibilité du téléphone.</string>
-    <string name="service_description">Permet au gros bouton de Vision d\'ouvrir la vision guidée, en appuyant sur le bouton Accessibilité d\'Android. Vision ne lit pas l\'écran. Elle sait seulement quand la caméra et le micro sont utilisés, pour revenir à l\'accueil à la fin de la vision guidée.\n\nAttention : laissez le raccourci Vision désactivé. S\'il est activé, le gros bouton n\'ouvre plus la vision guidée.</string>
-    <string name="service_intro">Attention : laissez le raccourci Vision désactivé. S\'il est activé, le gros bouton n\'ouvre plus la vision guidée.</string>
-    <string name="error_own_shortcut">La vision est bloquée par son propre raccourci. Quelqu\'un doit désactiver le raccourci Vision dans les réglages d\'accessibilité du téléphone.</string>
+    <string name="error_service_off">La vision n\'est pas configurée. Quelqu\'un doit activer Vision Launcher dans les réglages d\'accessibilité du téléphone.</string>
+    <string name="service_description">Permet au gros bouton de Vision Launcher d\'ouvrir la vision guidée, en appuyant sur le bouton Accessibilité d\'Android. Vision Launcher ne lit pas l\'écran. Elle sait seulement quand la caméra et le micro sont utilisés, pour revenir à l\'accueil à la fin de la vision guidée.\n\nAttention : laissez le raccourci Vision Launcher désactivé. S\'il est activé, le gros bouton n\'ouvre plus la vision guidée.</string>
+    <string name="service_intro">Attention : laissez le raccourci Vision Launcher désactivé. S\'il est activé, le gros bouton n\'ouvre plus la vision guidée.</string>
+    <string name="error_own_shortcut">La vision est bloquée par son propre raccourci. Quelqu\'un doit désactiver le raccourci Vision Launcher dans les réglages d\'accessibilité du téléphone.</string>
     <string name="error_shortcuts">La vision n\'est pas configurée. Dans les réglages d\'accessibilité du téléphone, quelqu\'un doit choisir la vision guidée comme seul raccourci du bouton Accessibilité.</string>
     <string name="error_not_opened">La vision ne s\'est pas ouverte. Touchez le milieu de l\'écran pour réessayer.</string>
     <string name="error_no_camera">La vision n\'a pas démarré. Appuyez sur le bouton Accueil, puis réessayez.</string>

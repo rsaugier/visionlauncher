@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Vision</string>
+    <string name="app_name" translatable="false">Vision Launcher</string>
     <!-- Language tag of the spoken messages below: must match the language of this file. -->
     <string name="tts_language">en</string>
     <string name="button">SEE</string>
@@ -9,10 +9,10 @@
     <string name="say_opening">Opening vision. Please wait.</string>
     <string name="say_wrong_place">Touch the middle of the screen.</string>
     <string name="error_missing">Vision is not available. The Gemini app must be installed, enabled and up to date.</string>
-    <string name="error_service_off">Vision is not set up. Someone must turn on Vision in the accessibility settings of the phone.</string>
-    <string name="service_description">Lets the big button of Vision open Guided Vision, by pressing the Accessibility button of Android. Vision does not read the screen. It only knows when the camera and the microphone are in use, to return to the home screen when Guided Vision ends.\n\nWarning: leave the Vision shortcut off. If it is on, the big button no longer opens Guided Vision.</string>
-    <string name="service_intro">Warning: leave the Vision shortcut off. If it is on, the big button no longer opens Guided Vision.</string>
-    <string name="error_own_shortcut">Vision is blocked by its own shortcut. Someone must turn off the Vision shortcut in the accessibility settings of the phone.</string>
+    <string name="error_service_off">Vision is not set up. Someone must turn on Vision Launcher in the accessibility settings of the phone.</string>
+    <string name="service_description">Lets the big button of Vision Launcher open Guided Vision, by pressing the Accessibility button of Android. Vision Launcher does not read the screen. It only knows when the camera and the microphone are in use, to return to the home screen when Guided Vision ends.\n\nWarning: leave the Vision Launcher shortcut off. If it is on, the big button no longer opens Guided Vision.</string>
+    <string name="service_intro">Warning: leave the Vision Launcher shortcut off. If it is on, the big button no longer opens Guided Vision.</string>
+    <string name="error_own_shortcut">Vision is blocked by its own shortcut. Someone must turn off the Vision Launcher shortcut in the accessibility settings of the phone.</string>
     <string name="error_shortcuts">Vision is not set up. In the accessibility settings of the phone, someone must choose Guided Vision as the only shortcut of the Accessibility button.</string>
     <string name="error_not_opened">Vision did not open. Touch the middle of the screen to try again.</string>
     <string name="error_no_camera">Vision did not start. Press the Home button, then try again.</string>

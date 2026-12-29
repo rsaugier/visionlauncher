@@ -10,8 +10,8 @@ android {
         applicationId 'io.github.rsaugier.visionlauncher'
         minSdk 31 // GLOBAL_ACTION_ACCESSIBILITY_BUTTON requires Android 12
         targetSdk 35
-        versionCode 7
-        versionName '0.7'
+        versionCode 8
+        versionName '0.8'
         resValue 'string', 'version', versionName // Shown on the home screen.
     }
 

@@ -47,9 +47,16 @@
             android:textSize="22sp" />
     </FrameLayout>
 
-    <View
+    <!-- Shows the app's version, for developers only: TalkBack ignores it. -->
+    <TextView
         android:id="@+id/bottom_margin"
         android:layout_width="match_parent"
         android:layout_height="@dimen/margin"
-        android:importantForAccessibility="no" />
+        android:gravity="bottom|end"
+        android:importantForAccessibility="no"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="4dp"
+        android:text="@string/version"
+        android:textColor="#9E9E9E"
+        android:textSize="12sp" />
 </LinearLayout>

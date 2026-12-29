@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tts_language">nl</string>
+    <string name="button">KIJKEN</string>
+    <string name="button_description">Kijken met de camera</string>
+    <string name="say_welcome">Startscherm. Tik op het midden van het scherm om te kijken.</string>
+    <string name="say_opening">De kijkhulp wordt geopend. Even wachten.</string>
+    <string name="say_wrong_place">Tik op het midden van het scherm.</string>
+    <string name="error_missing">De kijkhulp is niet beschikbaar. De Gemini-app moet geïnstalleerd, ingeschakeld en bijgewerkt zijn.</string>
+    <string name="error_service_off">De kijkhulp is niet ingesteld. Iemand moet Vision aanzetten in de toegankelijkheidsinstellingen van de telefoon.</string>
+    <string name="service_description">Hiermee kan de grote knop van Vision Visuele begeleiding openen, door op de toegankelijkheidsknop van Android te drukken. Vision leest het scherm niet. Vision weet alleen wanneer de camera en de microfoon in gebruik zijn, om terug te gaan naar het startscherm als Visuele begeleiding stopt.\n\nLet op: laat de snelkoppeling van Vision uitstaan. Als die aanstaat, opent de grote knop Visuele begeleiding niet meer.</string>
+    <string name="service_intro">Let op: laat de snelkoppeling van Vision uitstaan. Als die aanstaat, opent de grote knop Visuele begeleiding niet meer.</string>
+    <string name="error_own_shortcut">De kijkhulp wordt geblokkeerd door de snelkoppeling van Vision. Iemand moet de snelkoppeling van Vision uitzetten in de toegankelijkheidsinstellingen van de telefoon.</string>
+    <string name="error_shortcuts">De kijkhulp is niet ingesteld. In de toegankelijkheidsinstellingen van de telefoon moet iemand Visuele begeleiding kiezen als enige snelkoppeling van de toegankelijkheidsknop.</string>
+    <string name="error_not_opened">De kijkhulp is niet geopend. Tik op het midden van het scherm om het opnieuw te proberen.</string>
+    <string name="error_no_camera">De kijkhulp is niet gestart. Druk op de startknop en probeer het opnieuw.</string>
+</resources>

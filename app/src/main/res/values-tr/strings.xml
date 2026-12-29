@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tts_language">tr</string>
+    <string name="button">BAK</string>
+    <string name="button_description">Kamerayla bak</string>
+    <string name="say_welcome">Ana ekran. Görmek için ekranın ortasına dokunun.</string>
+    <string name="say_opening">Görme yardımı açılıyor. Lütfen bekleyin.</string>
+    <string name="say_wrong_place">Ekranın ortasına dokunun.</string>
+    <string name="error_missing">Görme yardımı kullanılamıyor. Gemini uygulaması yüklü, etkin ve güncel olmalı.</string>
+    <string name="error_service_off">Görme yardımı ayarlanmamış. Birinin telefonun erişilebilirlik ayarlarında Vision hizmetini açması gerekiyor.</string>
+    <string name="service_description">Vision uygulamasının büyük düğmesinin, Android\'in erişilebilirlik düğmesine basarak Rehberli Görme özelliğini açmasını sağlar. Vision ekranı okumaz. Yalnızca kameranın ve mikrofonun ne zaman kullanıldığını bilir; böylece Rehberli Görme sona erdiğinde ana ekrana döner.\n\nDikkat: Vision kısayolunu kapalı bırakın. Açık olursa büyük düğme artık Rehberli Görme özelliğini açmaz.</string>
+    <string name="service_intro">Dikkat: Vision kısayolunu kapalı bırakın. Açık olursa büyük düğme artık Rehberli Görme özelliğini açmaz.</string>
+    <string name="error_own_shortcut">Görme yardımı, Vision kısayolu tarafından engelleniyor. Birinin telefonun erişilebilirlik ayarlarında Vision kısayolunu kapatması gerekiyor.</string>
+    <string name="error_shortcuts">Görme yardımı ayarlanmamış. Birinin telefonun erişilebilirlik ayarlarında, erişilebilirlik düğmesinin tek kısayolu olarak Rehberli Görme özelliğini seçmesi gerekiyor.</string>
+    <string name="error_not_opened">Görme yardımı açılmadı. Yeniden denemek için ekranın ortasına dokunun.</string>
+    <string name="error_no_camera">Görme yardımı başlamadı. Ana ekran düğmesine basın, sonra yeniden deneyin.</string>
+</resources>

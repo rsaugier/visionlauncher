@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tts_language">ar</string>
+    <string name="button">انظر</string>
+    <string name="button_description">النظر بالكاميرا</string>
+    <string name="say_welcome">الشاشة الرئيسية. للرؤية، المس وسط الشاشة.</string>
+    <string name="say_opening">جارٍ فتح المساعدة البصرية. يُرجى الانتظار.</string>
+    <string name="say_wrong_place">المس وسط الشاشة.</string>
+    <string name="error_missing">المساعدة البصرية غير متاحة. يجب أن يكون تطبيق Gemini مثبّتًا ومفعّلًا ومحدّثًا.</string>
+    <string name="error_service_off">لم يتم إعداد المساعدة البصرية. يجب أن يفعّل أحد الأشخاص خدمة Vision في إعدادات تسهيل الاستخدام على الهاتف.</string>
+    <string name="service_description">تسمح للزر الكبير في تطبيق Vision بفتح ميزة «العرض الموجّه» من خلال الضغط على زر أدوات تسهيل الاستخدام في Android. لا يقرأ تطبيق Vision الشاشة، بل يعرف فقط متى تكون الكاميرا والميكروفون قيد الاستخدام، للعودة إلى الشاشة الرئيسية عند انتهاء «العرض الموجّه».\n\nتنبيه: اترك اختصار Vision غير مفعّل. إذا كان مفعّلًا، فلن يفتح الزر الكبير ميزة «العرض الموجّه».</string>
+    <string name="service_intro">تنبيه: اترك اختصار Vision غير مفعّل. إذا كان مفعّلًا، فلن يفتح الزر الكبير ميزة «العرض الموجّه».</string>
+    <string name="error_own_shortcut">المساعدة البصرية محظورة بسبب اختصار Vision. يجب أن يوقف أحد الأشخاص اختصار Vision في إعدادات تسهيل الاستخدام على الهاتف.</string>
+    <string name="error_shortcuts">لم يتم إعداد المساعدة البصرية. في إعدادات تسهيل الاستخدام على الهاتف، يجب أن يختار أحد الأشخاص «العرض الموجّه» كاختصار وحيد لزر أدوات تسهيل الاستخدام.</string>
+    <string name="error_not_opened">لم تُفتح المساعدة البصرية. المس وسط الشاشة لإعادة المحاولة.</string>
+    <string name="error_no_camera">لم تبدأ المساعدة البصرية. اضغط على زر الشاشة الرئيسية، ثم أعد المحاولة.</string>
+</resources>

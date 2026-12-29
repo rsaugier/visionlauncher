@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tts_language">it</string>
+    <string name="button">VEDERE</string>
+    <string name="button_description">Vedere con la fotocamera</string>
+    <string name="say_welcome">Schermata Home. Per vedere, tocchi il centro dello schermo.</string>
+    <string name="say_opening">Apro l\'assistenza visiva. Attenda.</string>
+    <string name="say_wrong_place">Tocchi il centro dello schermo.</string>
+    <string name="error_missing">L\'assistenza visiva non è disponibile. L\'app Gemini deve essere installata, attiva e aggiornata.</string>
+    <string name="error_service_off">L\'assistenza visiva non è configurata. Qualcuno deve attivare Vision nelle impostazioni di accessibilità del telefono.</string>
+    <string name="service_description">Permette al grande pulsante di Vision di aprire la guida visiva, premendo il pulsante Accessibilità di Android. Vision non legge lo schermo. Sa solo quando la fotocamera e il microfono sono in uso, per tornare alla schermata Home quando la guida visiva termina.\n\nAttenzione: lasci disattivata la scorciatoia di Vision. Se è attiva, il grande pulsante non apre più la guida visiva.</string>
+    <string name="service_intro">Attenzione: lasci disattivata la scorciatoia di Vision. Se è attiva, il grande pulsante non apre più la guida visiva.</string>
+    <string name="error_own_shortcut">L\'assistenza visiva è bloccata dalla scorciatoia di Vision. Qualcuno deve disattivare la scorciatoia di Vision nelle impostazioni di accessibilità del telefono.</string>
+    <string name="error_shortcuts">L\'assistenza visiva non è configurata. Nelle impostazioni di accessibilità del telefono, qualcuno deve scegliere la guida visiva come unica scorciatoia del pulsante Accessibilità.</string>
+    <string name="error_not_opened">L\'assistenza visiva non si è aperta. Tocchi il centro dello schermo per riprovare.</string>
+    <string name="error_no_camera">L\'assistenza visiva non si è avviata. Prema il pulsante Home, poi riprovi.</string>
+</resources>

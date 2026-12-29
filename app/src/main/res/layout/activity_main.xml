@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Margins: keep the button away from the notification shade and the navigation buttons.
+         A tap there directs the user to the button. -->
+    <View
+        android:id="@+id/top_margin"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/margin"
+        android:importantForAccessibility="no" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- The text shrinks to fit on one line: some translations are longer. -->
+        <!-- No stateListAnimator: its elevation would draw the button over the message. -->
+        <Button
+            android:id="@+id/open_vision"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:autoSizeMaxTextSize="80sp"
+            android:autoSizeMinTextSize="24sp"
+            android:autoSizeTextType="uniform"
+            android:background="@drawable/big_button"
+            android:contentDescription="@string/button_description"
+            android:maxLines="1"
+            android:stateListAnimator="@null"
+            android:text="@string/button"
+            android:textColor="@android:color/black"
+            android:textStyle="bold" />
+
+        <!-- Error message, if any. Not clickable: taps go through to the button. -->
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="24dp"
+            android:textColor="@android:color/black"
+            android:textSize="22sp" />
+    </FrameLayout>
+
+    <View
+        android:id="@+id/bottom_margin"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/margin"
+        android:importantForAccessibility="no" />
+</LinearLayout>

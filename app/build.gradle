@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'io.github.rsaugier.visionlauncher'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'io.github.rsaugier.visionlauncher'
+        minSdk 31 // GLOBAL_ACTION_ACCESSIBILITY_BUTTON requires Android 12
+        targetSdk 35
+        versionCode 7
+        versionName '0.7'
+    }
+
+    // Lets the user choose the app's language in the Android settings (Android 13 or later).
+    androidResources {
+        generateLocaleConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
